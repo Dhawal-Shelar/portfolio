@@ -6,6 +6,7 @@ import path from "path" // add this
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: "/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"), // '@' now points to 'src'

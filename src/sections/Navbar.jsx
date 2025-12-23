@@ -33,7 +33,7 @@ const Navbar = () => {
             className="flex cursor-pointer text-neutral-400 hover:text-white sm:hidden"
           >
             <img 
-              src={isOpen ? "public/assets/close.svg" : "public/assets/menu.svg"} 
+              src={isOpen ? "/assets/close.svg" : "/assets/menu.svg"} 
               className="w-6 h-6" 
               alt="menu"
             />

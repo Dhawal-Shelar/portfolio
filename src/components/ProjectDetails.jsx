@@ -21,7 +21,7 @@ const ProjectDetails = ({
           onClick={closeModal}
           className='absolute top-5 right-5 p-2 rounded-sm bg-midnight hover:bg-gray-500'
         >
-          <img src="/public/assets/close.svg" alt="close" className='w-6 h-6' />
+          <img src="/assets/close.svg" alt="close" className='w-6 h-6' />
         </button>
 
         {/* Image */}

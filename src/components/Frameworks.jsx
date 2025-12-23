@@ -23,12 +23,12 @@ export function Frameworks() {
     <div className="relative   flex h-[15rem] w-full flex-col items-end justify-end">
       <OrbitingCircles iconSize={40}>
         {skills.map((skill) => (
-          <Icon key={skill} src={`public/assets/logos/${skill}.svg`} />
+          <Icon key={skill} src={`/assets/logos/${skill}.svg`} />
         ))}
       </OrbitingCircles>
       <OrbitingCircles iconSize={30} radius={100} reverse speed={2}>
                 {skills.map((skill) => (
-          <Icon key={skill} src={`public/assets/logos/${skill}.svg`} />
+          <Icon key={skill} src={`/assets/logos/${skill}.svg`} />
         ))}
       </OrbitingCircles>
     </div>

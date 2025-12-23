@@ -12,7 +12,7 @@ import { useGLTF, useAnimations } from '@react-three/drei'
 export function SilverSoldier(props) {
   const group = useRef()
   const { nodes, materials, animations } = useGLTF(
-    '/public/public/assets/silver_soldier_animated.glb'
+    '/assets/silver_soldier_animated.glb'
   )
 
   const { actions } = useAnimations(animations, group)
@@ -113,4 +113,4 @@ export function SilverSoldier(props) {
   )
 }
 
-useGLTF.preload('/public/public/assets/silver_soldier_animated.glb')
+useGLTF.preload('/assets/silver_soldier_animated.glb')

@@ -34,7 +34,7 @@ const Project = ({
           className='flex items-center gap-1 cursor-pointer hover-animation'
         >
           Read More
-          <img src="/public/assets/arrow-right.svg" alt="arrow" />
+          <img src="/assets/arrow-right.svg" alt="arrow" />
         </button>
       </div>
 

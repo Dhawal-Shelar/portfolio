@@ -3,7 +3,7 @@ import React, { useRef } from 'react'
 import { useGLTF } from '@react-three/drei'
 
 export function TurboBot(props) {
-  const { nodes, materials } = useGLTF('/public/public/assets/turbobolt_the_cartoon_robot.glb')
+  const { nodes, materials } = useGLTF('/assets/turbobolt_the_cartoon_robot.glb')
   return (
     <group {...props} dispose={null}>
       <group scale={0.01}>
@@ -26,4 +26,4 @@ export function TurboBot(props) {
   )
 }
 
-useGLTF.preload('/public/public/assets/turbobolt_the_cartoon_robot.glb')
+useGLTF.preload('/assets/turbobolt_the_cartoon_robot.glb')

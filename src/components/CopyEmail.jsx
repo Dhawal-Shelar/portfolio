@@ -26,7 +26,7 @@ const CopyEmail = () => {
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.1, ease: "easeInOut" }}
           >
-            <img src="public/assets/copy-done.svg" className='w-5' alt="email done" />
+            <img src="/assets/copy-done.svg" className='w-5' alt="email done" />
             Email Has Been Coppied
           </motion.p>
         ) : (
@@ -38,7 +38,7 @@ const CopyEmail = () => {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.1 }}
           >
-            <img src="public/assets/copy.svg" className='w-5' alt="copy icon" />
+            <img src="/assets/copy.svg" className='w-5' alt="copy icon" />
             Copy My Email
           </motion.p>
         )}

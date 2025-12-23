@@ -15,7 +15,7 @@ const AboutSection2 = () => {
       <div className='grid grid-cols-1 gap-4 md:grid-cols-6 md:auto-rows-[18rem] mt-12'>
         {/* Grid Items */}
       <div className='flex items-end grid-default-color grid-1'>
-        <img src="public/assets/coding-pov.png" 
+        <img src="/assets/coding-pov.png" 
         className='absolute scale-[1.75] right-[5rem] -top-[1rem] md:left-50 md:inset-y-10 lg:scale-[2.5]' />
         <div className='z-10'>
         <p className='headtext'>Python Django and REST Framework</p>
@@ -56,19 +56,19 @@ const AboutSection2 = () => {
 
           <Card  
           style={{rotate: '12deg', top: '10%', left: '10%'}}
-          image={'public/assets/logos/Python-Symbol.png'}
+          image={'/assets/logos/Python-Symbol.png'}
           containerRef={grid2Container}
           />
 
           <Card
           style={{rotate: '15deg', top: '30%', left: '10%'}}
-          image={'public/assets/logos/html5.svg'}
+          image={'/assets/logos/html5.svg'}
           containerRef={grid2Container}
           />
   
           <Card
           style={{rotate: '10deg', top: '30%', left: '60%'}}
-          image={'public/assets/logos/css3.svg'}
+          image={'/assets/logos/css3.svg'}
           containerRef={grid2Container}
           />
         </div>

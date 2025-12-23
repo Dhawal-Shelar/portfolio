@@ -13,14 +13,14 @@ const ParallaxBackground = () => {
         {/*background sky*/}
         <div className='absolute inset-0 w-full h-screen -z-50'
         style={{
-          backgroundImage: 'url(public/assets/sky2.jpg)',
+          backgroundImage: 'url(/assets/sky2.jpg)',
           backgroundPosition: 'bottom',
           backgroundSize: 'cover',
         }}/>
         {/*mountain layer 3*/}
         <motion.div className='absolute inset-0 w-full h-screen -z-40'
         style={{
-          backgroundImage: 'url(public/assets/mountain-3.png)',
+          backgroundImage: 'url(/assets/mountain-3.png)',
           backgroundPosition: 'bottom',
           backgroundSize: 'cover',
           y: mountain3y,
@@ -28,7 +28,7 @@ const ParallaxBackground = () => {
         {/* planets */}
         <motion.div className='absolute inset-0 w-full h-screen -z-30'
         style={{
-          backgroundImage: 'url(public/assets/planets.png)',
+          backgroundImage: 'url(/assets/planets.png)',
           backgroundPosition: 'bottom',
           backgroundSize: 'cover',
           x: planetsX,
@@ -36,7 +36,7 @@ const ParallaxBackground = () => {
         {/* mountain layer 2 */}
         <motion.div className='absolute inset-0 w-full h-screen -z-30'
         style={{
-          backgroundImage: 'url(public/assets/mountain-2.png)',
+          backgroundImage: 'url(/assets/mountain-2.png)',
           backgroundPosition: 'bottom',
           backgroundSize: 'cover',
           y: mountain2y,
@@ -44,7 +44,7 @@ const ParallaxBackground = () => {
         {/*mountain layer 1*/}
         <motion.div className='absolute inset-0 w-full h-screen -z-30'
         style={{
-          backgroundImage: 'url(public/assets/mountain-1.png)',
+          backgroundImage: 'url(/assets/mountain-1.png)',
           backgroundPosition: 'bottom',
           backgroundSize: 'cover',
           y: mountain1y,
