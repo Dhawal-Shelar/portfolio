@@ -10,7 +10,7 @@ export const myProjects = [
       "Designed a responsive frontend with Bootstrap, enhancing user experience.",
       "Added functionality of django-mailer and SMTP for email notifications and order confirmations.",
     ],
-    href: "",
+    href: "https://vkkfoods.com/",
     logo: "",
     image: "/public/assets/image.png",
     tags: [
@@ -47,7 +47,7 @@ export const myProjects = [
       "Developed a React-based frontend with Next.js and Tailwind CSS for a sleek user experience.",
       "Connected to a secure MySQL database for user data storage.",
     ],
-    href: "https://cooltechservices.net/",
+    href: "https://cooltechservice.net/",
     logo: "",
     image: "/assets/logos/cooltech.png",
     tags: [
