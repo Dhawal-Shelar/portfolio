@@ -55,7 +55,7 @@ const ProjectDetails = ({
             </div>
 
             <a
-              href="https://www.vkkfoods.com"
+              href= {href}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-medium hover-animation cursor-pointer"

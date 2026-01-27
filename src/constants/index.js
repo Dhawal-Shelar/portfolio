@@ -36,43 +36,65 @@ export const myProjects = [
       },
     ],
   },
-  // {
-  //   id: 2,
-  //   title: "Authentication & Authorization System",
-  //   description:
-  //     "A secure authentication and authorization system using Auth0 for seamless user management.",
-  //   subDescription: [
-  //     "Integrated Auth0 for authentication, supporting OAuth, JWT, and multi-factor authentication.",
-  //     "Implemented role-based access control (RBAC) for fine-grained user permissions.",
-  //     "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
-  //     "Connected to a secure SQLite database for user data storage.",
-  //   ],
-  //   href: "",
-  //   logo: "",
-  //   image: "/assets/projects/auth-system.jpg",
-  //   tags: [
-  //     {
-  //       id: 1,
-  //       name: "Auth0",
-  //       path: "/assets/logos/auth0.svg",
-  //     },
-  //     {
-  //       id: 2,
-  //       name: "React",
-  //       path: "/assets/logos/react.svg",
-  //     },
-  //     {
-  //       id: 3,
-  //       name: "SQLite",
-  //       path: "/assets/logos/sqlite.svg",
-  //     },
-  //     {
-  //       id: 4,
-  //       name: "TailwindCSS",
-  //       path: "/assets/logos/tailwindcss.svg",
-  //     },
-  //   ],
-  // },
+  {
+    id: 2,
+    title: "CoolTech Services - An Ecommerce Platform for New ACs and Repairs", 
+    description:
+      "“CoolTech Services is a full-stack eCommerce platform for AC repair and servicing, designed to allow users to browse services, book repairs, and manage orders seamlessly",
+    subDescription: [
+      "The frontend is built with Next.js, HTML, and CSS to deliver a fast, responsive user experience, while the backend uses Django and Django REST Framework to handle authentication, service management, and APIs",
+      "The application is deployed on AWS, ensuring scalability, performance, and secure data handling.”",
+      "Developed a React-based frontend with Next.js and Tailwind CSS for a sleek user experience.",
+      "Connected to a secure MySQL database for user data storage.",
+    ],
+    href: "https://cooltechservices.net/",
+    logo: "",
+    image: "/assets/logos/cooltech.png",
+    tags: [
+      {
+        id: 1,
+        name: "Next.js",
+        path: "/assets/logos/next.png",
+      },
+      {
+        id: 2,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "SQLite",
+        path: "/assets/logos/sqlite.svg",
+      },
+      {
+        id: 4,
+        name: "TailwindCSS",
+        path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 5,
+        name: "Django",
+        path: "/assets/logos/django.svg",
+      },
+            {
+        id: 6,
+        name: "Django Rest",
+        path: "/assets/logos/rest.png",
+      },
+                  {
+        id: 7,
+        name: "html5",
+        path: "/assets/logos/html5.svg",
+      },
+                  {
+        id: 8,
+        name: "css3",
+        path: "/assets/logos/css3.svg",
+      },
+      
+
+    ],
+  },
   // {
   //   id: 3,
   //   title: "Blazor Web App",
